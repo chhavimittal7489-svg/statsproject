@@ -12,8 +12,6 @@ DA 2141 Statistics for Data Science — course project.
 | Final report | `report/Final_Report.pdf` (editable: `report/Final_Report.docx`) |
 | Presentation | `presentation/Presentation.pptx` (speaker notes on every slide), `presentation/Presentation.pdf` |
 
-Before submitting, replace `[Student name(s) and roll number(s)]` on the report title page and on slide 1.
-
 ## References used
 
 1. Kumari, Tripathi, Lodhi & Wang (2025), Burr-XII under block progressive Type-II censoring, *Comm. Stat. – Sim. & Comp.* (only the abstract was available; the PDF in this folder named *Variable selection for censored data…* is a different article).
